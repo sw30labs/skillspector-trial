@@ -141,3 +141,7 @@ The engine is the single source of truth for detection; the UI only calls `Skill
 ## License
 
 MIT · Nic Cravino
+
+## Repository profile
+
+- [View the repository profile](https://sw30labs.github.io/skillspector-trial/profile/)
